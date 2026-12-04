@@ -1,36 +1,30 @@
 {
-  "generated": "2026-12-04T08:36:31.749073+00:00",
-  "generated_hst": "2026-12-03 22:36 HST",
+  "generated": "2026-12-04T17:57:39.583611+00:00",
+  "generated_hst": "2026-12-04 07:57 HST",
   "summary": {
-    "total": 57,
+    "total": 54,
     "largest_mag": 2.72,
-    "avg_depth_km": 26.5,
+    "avg_depth_km": 25.8,
     "m2_plus": 11,
     "m3_plus": 0,
-    "period_start": "2026-11-27T08:36:31.749073+00:00",
-    "period_end": "2026-12-04T08:36:31.749073+00:00"
+    "period_start": "2026-11-27T17:57:39.583611+00:00",
+    "period_end": "2026-12-04T17:57:39.583611+00:00"
   },
   "summary_30d": {
-    "total": 328,
+    "total": 327,
     "largest_mag": 3.27,
-    "avg_depth_km": 25.5,
-    "m2_plus": 70,
+    "avg_depth_km": 25.6,
+    "m2_plus": 68,
     "m3_plus": 2
   },
   "regions_7d": {
-    "P\u0101hala (deep)": 37,
-    "Elsewhere on the island": 8,
-    "K\u012blauea rift zones": 10,
+    "K\u012blauea rift zones": 11,
+    "P\u0101hala (deep)": 34,
+    "Elsewhere on the island": 7,
     "K\u012blauea summit": 1,
     "Mauna Loa": 1
   },
   "daily": [
-    {
-      "date": "2026-11-04",
-      "total": 9,
-      "m2_plus": 4,
-      "summit": 0
-    },
     {
       "date": "2026-11-05",
       "total": 9,
@@ -204,9 +198,48 @@
       "total": 7,
       "m2_plus": 1,
       "summit": 0
+    },
+    {
+      "date": "2026-12-04",
+      "total": 3,
+      "m2_plus": 0,
+      "summit": 0
     }
   ],
   "earthquakes": [
+    {
+      "mag": 1.87,
+      "place": "16 km SSW of Volcano, Hawaii",
+      "time": 1796403295860,
+      "depth": 31.7800006866455,
+      "lat": 19.3052,
+      "lon": -155.2922,
+      "region": "K\u012blauea rift zones",
+      "type": "earthquake",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/hv75080227"
+    },
+    {
+      "mag": 1.94,
+      "place": "15 km SSW of Volcano, Hawaii",
+      "time": 1796391469540,
+      "depth": 32.2599983215332,
+      "lat": 19.313,
+      "lon": -155.2983,
+      "region": "K\u012blauea rift zones",
+      "type": "earthquake",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/hv75080177"
+    },
+    {
+      "mag": 1.82,
+      "place": "0 km NNW of P\u0101hala, Hawaii",
+      "time": 1796386405240,
+      "depth": 27.75,
+      "lat": 19.2098,
+      "lon": -155.4812,
+      "region": "P\u0101hala (deep)",
+      "type": "earthquake",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/hv75080147"
+    },
     {
       "mag": 1.81,
       "place": "2 km SSE of P\u0101hala, Hawaii",
@@ -3770,50 +3803,6 @@
       "region": "Mauna Loa",
       "type": "earthquake",
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/hv75068576"
-    },
-    {
-      "mag": 2.04,
-      "place": "22 km SSE of Naalehu, Hawaii",
-      "time": 1793813797450,
-      "depth": 35.72,
-      "lat": 18.872,
-      "lon": -155.5103,
-      "region": "Elsewhere on the island",
-      "type": "earthquake",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/hv75068521"
-    },
-    {
-      "mag": 1.77,
-      "place": "9 km SSE of P\u0101hala, Hawaii",
-      "time": 1793805113190,
-      "depth": 27.9099998474121,
-      "lat": 19.1205,
-      "lon": -155.4457,
-      "region": "P\u0101hala (deep)",
-      "type": "earthquake",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/hv75068486"
-    },
-    {
-      "mag": 2.01,
-      "place": "16 km S of Fern Forest, Hawaii",
-      "time": 1793798566080,
-      "depth": 1.79,
-      "lat": 19.3213,
-      "lon": -155.122,
-      "region": "K\u012blauea rift zones",
-      "type": "earthquake",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/hv75068461"
-    },
-    {
-      "mag": 1.33,
-      "place": "11 km NE of P\u0101hala, Hawaii",
-      "time": 1793783281430,
-      "depth": 29.21,
-      "lat": 19.2672,
-      "lon": -155.3913,
-      "region": "P\u0101hala (deep)",
-      "type": "earthquake",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/hv75068401"
     }
   ]
 }
