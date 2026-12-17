@@ -1,26 +1,26 @@
 {
-  "generated": "2026-12-17T16:33:56.427241+00:00",
-  "generated_hst": "2026-12-17 06:33 HST",
+  "generated": "2026-12-17T21:12:50.013328+00:00",
+  "generated_hst": "2026-12-17 11:12 HST",
   "summary": {
-    "total": 73,
+    "total": 69,
     "largest_mag": 3.91,
-    "avg_depth_km": 22.7,
-    "m2_plus": 34,
+    "avg_depth_km": 23.2,
+    "m2_plus": 30,
     "m3_plus": 2,
-    "period_start": "2026-12-10T16:33:56.427241+00:00",
-    "period_end": "2026-12-17T16:33:56.427241+00:00"
+    "period_start": "2026-12-10T21:12:50.013328+00:00",
+    "period_end": "2026-12-17T21:12:50.013328+00:00"
   },
   "summary_30d": {
-    "total": 347,
+    "total": 345,
     "largest_mag": 3.91,
     "avg_depth_km": 24.9,
-    "m2_plus": 98,
+    "m2_plus": 94,
     "m3_plus": 3
   },
   "regions_7d": {
-    "K\u012blauea rift zones": 16,
-    "P\u0101hala (deep)": 27,
-    "Elsewhere on the island": 30
+    "K\u012blauea rift zones": 14,
+    "P\u0101hala (deep)": 26,
+    "Elsewhere on the island": 29
   },
   "daily": [
     {
@@ -176,13 +176,13 @@
     {
       "date": "2026-12-13",
       "total": 14,
-      "m2_plus": 8,
+      "m2_plus": 7,
       "summit": 0
     },
     {
       "date": "2026-12-14",
       "total": 11,
-      "m2_plus": 5,
+      "m2_plus": 4,
       "summit": 0
     },
     {
@@ -194,57 +194,57 @@
     {
       "date": "2026-12-16",
       "total": 10,
-      "m2_plus": 2,
+      "m2_plus": 3,
       "summit": 0
     },
     {
       "date": "2026-12-17",
       "total": 3,
-      "m2_plus": 3,
+      "m2_plus": 1,
       "summit": 0
     }
   ],
   "earthquakes": [
     {
-      "mag": 2.16,
+      "mag": 1.58,
       "place": "17 km NNE of P\u0101hala, Hawaii",
-      "time": 1797519197510,
-      "depth": 7.65000009536743,
-      "lat": 19.3503,
-      "lon": -155.421,
+      "time": 1797519197290,
+      "depth": 8.79,
+      "lat": 19.3507,
+      "lon": -155.4265,
       "region": "K\u012blauea rift zones",
       "type": "earthquake",
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/hv75085957"
     },
     {
-      "mag": 2.65,
-      "place": "2 km SSE of P\u0101hala, Hawaii",
-      "time": 1797514405310,
-      "depth": 31.0699996948242,
-      "lat": 19.18,
-      "lon": -155.4703,
+      "mag": 2.15,
+      "place": "3 km SSE of P\u0101hala, Hawaii",
+      "time": 1797514405240,
+      "depth": 32.16,
+      "lat": 19.1782,
+      "lon": -155.4657,
       "region": "P\u0101hala (deep)",
       "type": "earthquake",
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/hv75085952"
     },
     {
-      "mag": 2.41,
-      "place": "5 km S of P\u0101hala, Hawaii",
-      "time": 1797506027330,
-      "depth": 37.9700012207031,
-      "lat": 19.1517,
-      "lon": -155.4698,
+      "mag": 1.74,
+      "place": "3 km SSE of P\u0101hala, Hawaii",
+      "time": 1797506027350,
+      "depth": 39.34,
+      "lat": 19.1753,
+      "lon": -155.4668,
       "region": "P\u0101hala (deep)",
       "type": "earthquake",
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/hv75085907"
     },
     {
-      "mag": 1.98,
+      "mag": 2,
       "place": "11 km NNW of Wai\u2018\u014dhinu, Hawaii",
-      "time": 1797475791790,
-      "depth": 1.36000001430511,
-      "lat": 19.1705,
-      "lon": -155.6475,
+      "time": 1797475791570,
+      "depth": 2,
+      "lat": 19.1648,
+      "lon": -155.664,
       "region": "Elsewhere on the island",
       "type": "earthquake",
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/hv75085772"
@@ -261,13 +261,13 @@
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/hv75085757"
     },
     {
-      "mag": 2.38,
-      "place": "21 km ESE of Naalehu, Hawaii",
-      "time": 1797466102570,
-      "depth": 29.0900001525879,
-      "lat": 19.0217,
-      "lon": -155.3768,
-      "region": "Elsewhere on the island",
+      "mag": 2.16,
+      "place": "16 km SE of P\u0101hala, Hawaii",
+      "time": 1797466102990,
+      "depth": 31.86,
+      "lat": 19.0783,
+      "lon": -155.3852,
+      "region": "P\u0101hala (deep)",
       "type": "earthquake",
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/hv75085732"
     },
@@ -503,12 +503,12 @@
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/hv75084952"
     },
     {
-      "mag": 2.15,
-      "place": "13 km NNE of P\u0101hala, Hawaii",
-      "time": 1797311797230,
-      "depth": 28.6700000762939,
-      "lat": 19.3068,
-      "lon": -155.409,
+      "mag": 1.35,
+      "place": "13 km NE of P\u0101hala, Hawaii",
+      "time": 1797311797390,
+      "depth": 28.1,
+      "lat": 19.304,
+      "lon": -155.4005,
       "region": "P\u0101hala (deep)",
       "type": "earthquake",
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/hv75084942"
@@ -635,12 +635,12 @@
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/hv75084357"
     },
     {
-      "mag": 2.08,
+      "mag": 1.47,
       "place": "13 km SW of Volcano, Hawaii",
-      "time": 1797203303290,
-      "depth": 25.3600006103516,
-      "lat": 19.3562,
-      "lon": -155.3238,
+      "time": 1797203303270,
+      "depth": 25.58,
+      "lat": 19.3555,
+      "lon": -155.3217,
       "region": "K\u012blauea rift zones",
       "type": "earthquake",
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/hv75084342"
@@ -3999,28 +3999,6 @@
       "region": "P\u0101hala (deep)",
       "type": "earthquake",
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/hv75071582"
-    },
-    {
-      "mag": 1.51,
-      "place": "17 km SW of Volcano, Hawaii",
-      "time": 1794942927680,
-      "depth": 29.05,
-      "lat": 19.3148,
-      "lon": -155.3393,
-      "region": "P\u0101hala (deep)",
-      "type": "earthquake",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/hv75071492"
-    },
-    {
-      "mag": 2.13,
-      "place": "22 km SSE of P\u0101hala, Hawaii",
-      "time": 1794941185930,
-      "depth": 30.03,
-      "lat": 19.0268,
-      "lon": -155.364,
-      "region": "Elsewhere on the island",
-      "type": "earthquake",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/hv75071477"
     }
   ]
 }
