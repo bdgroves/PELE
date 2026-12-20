@@ -1,27 +1,27 @@
 {
-  "generated": "2026-12-20T18:22:20.194161+00:00",
-  "generated_hst": "2026-12-20 08:22 HST",
+  "generated": "2026-12-20T22:23:15.712122+00:00",
+  "generated_hst": "2026-12-20 12:23 HST",
   "summary": {
-    "total": 72,
+    "total": 70,
     "largest_mag": 3.91,
-    "avg_depth_km": 23.8,
+    "avg_depth_km": 24.5,
     "m2_plus": 28,
     "m3_plus": 1,
-    "period_start": "2026-12-13T18:22:20.194161+00:00",
-    "period_end": "2026-12-20T18:22:20.194161+00:00"
+    "period_start": "2026-12-13T22:23:15.712122+00:00",
+    "period_end": "2026-12-20T22:23:15.712122+00:00"
   },
   "summary_30d": {
     "total": 326,
     "largest_mag": 3.91,
     "avg_depth_km": 24.5,
-    "m2_plus": 92,
+    "m2_plus": 93,
     "m3_plus": 3
   },
   "regions_7d": {
-    "K\u012blauea rift zones": 16,
+    "Elsewhere on the island": 22,
+    "K\u012blauea rift zones": 14,
     "P\u0101hala (deep)": 28,
     "K\u012blauea summit": 2,
-    "Elsewhere on the island": 22,
     "Mauna Loa": 4
   },
   "daily": [
@@ -201,12 +201,23 @@
     },
     {
       "date": "2026-12-20",
-      "total": 4,
-      "m2_plus": 4,
+      "total": 5,
+      "m2_plus": 5,
       "summit": 0
     }
   ],
   "earthquakes": [
+    {
+      "mag": 2.6,
+      "place": "7 km E of Hilo, Hawaii",
+      "time": 1797789148978,
+      "depth": 46.587,
+      "lat": 19.7317,
+      "lon": -155.0152,
+      "region": "Elsewhere on the island",
+      "type": "earthquake",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7gl"
+    },
     {
       "mag": 2.41,
       "place": "19 km NNE of P\u0101hala, Hawaii",
@@ -3781,17 +3792,6 @@
       "region": "Elsewhere on the island",
       "type": "earthquake",
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/hv75073882"
-    },
-    {
-      "mag": 1.81,
-      "place": "25 km ESE of P\u0101hala, Hawaii",
-      "time": 1795203617690,
-      "depth": 41.31,
-      "lat": 19.1495,
-      "lon": -155.24,
-      "region": "Elsewhere on the island",
-      "type": "earthquake",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/hv75073757"
     }
   ]
 }
