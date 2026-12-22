@@ -1,14 +1,14 @@
 {
-  "generated": "2026-12-22T16:45:18.136891+00:00",
-  "generated_hst": "2026-12-22 06:45 HST",
+  "generated": "2026-12-22T21:57:14.851191+00:00",
+  "generated_hst": "2026-12-22 11:57 HST",
   "summary": {
-    "total": 69,
+    "total": 66,
     "largest_mag": 3.91,
-    "avg_depth_km": 25.0,
-    "m2_plus": 26,
+    "avg_depth_km": 24.7,
+    "m2_plus": 24,
     "m3_plus": 1,
-    "period_start": "2026-12-15T16:45:18.136891+00:00",
-    "period_end": "2026-12-22T16:45:18.136891+00:00"
+    "period_start": "2026-12-15T21:57:14.851191+00:00",
+    "period_end": "2026-12-22T21:57:14.851191+00:00"
   },
   "summary_30d": {
     "total": 324,
@@ -18,9 +18,9 @@
     "m3_plus": 3
   },
   "regions_7d": {
-    "P\u0101hala (deep)": 37,
+    "P\u0101hala (deep)": 35,
     "K\u012blauea rift zones": 13,
-    "Elsewhere on the island": 13,
+    "Elsewhere on the island": 12,
     "K\u012blauea summit": 2,
     "Mauna Loa": 4
   },
