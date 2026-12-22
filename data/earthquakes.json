@@ -1,36 +1,30 @@
 {
-  "generated": "2026-12-22T08:53:29.060565+00:00",
-  "generated_hst": "2026-12-21 22:53 HST",
+  "generated": "2026-12-22T16:45:18.136891+00:00",
+  "generated_hst": "2026-12-22 06:45 HST",
   "summary": {
-    "total": 71,
+    "total": 69,
     "largest_mag": 3.91,
     "avg_depth_km": 25.0,
-    "m2_plus": 24,
+    "m2_plus": 26,
     "m3_plus": 1,
-    "period_start": "2026-12-15T08:53:29.060565+00:00",
-    "period_end": "2026-12-22T08:53:29.060565+00:00"
+    "period_start": "2026-12-15T16:45:18.136891+00:00",
+    "period_end": "2026-12-22T16:45:18.136891+00:00"
   },
   "summary_30d": {
-    "total": 331,
+    "total": 324,
     "largest_mag": 3.91,
     "avg_depth_km": 24.5,
-    "m2_plus": 89,
+    "m2_plus": 90,
     "m3_plus": 3
   },
   "regions_7d": {
+    "P\u0101hala (deep)": 37,
     "K\u012blauea rift zones": 13,
-    "P\u0101hala (deep)": 35,
-    "Elsewhere on the island": 17,
+    "Elsewhere on the island": 13,
     "K\u012blauea summit": 2,
     "Mauna Loa": 4
   },
   "daily": [
-    {
-      "date": "2026-11-22",
-      "total": 18,
-      "m2_plus": 3,
-      "summit": 2
-    },
     {
       "date": "2026-11-23",
       "total": 16,
@@ -201,12 +195,51 @@
     },
     {
       "date": "2026-12-21",
-      "total": 15,
-      "m2_plus": 4,
+      "total": 16,
+      "m2_plus": 5,
+      "summit": 0
+    },
+    {
+      "date": "2026-12-22",
+      "total": 2,
+      "m2_plus": 2,
       "summit": 0
     }
   ],
   "earthquakes": [
+    {
+      "mag": 2.03,
+      "place": "10 km NE of P\u0101hala, Hawaii",
+      "time": 1797951714220,
+      "depth": 30.6299991607666,
+      "lat": 19.2573,
+      "lon": -155.4007,
+      "region": "P\u0101hala (deep)",
+      "type": "earthquake",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/hv75088067"
+    },
+    {
+      "mag": 2.2,
+      "place": "4 km SW of P\u0101hala, Hawaii",
+      "time": 1797937910340,
+      "depth": 32.7799987792969,
+      "lat": 19.171,
+      "lon": -155.5073,
+      "region": "P\u0101hala (deep)",
+      "type": "earthquake",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/hv75088007"
+    },
+    {
+      "mag": 2.41,
+      "place": "5 km SW of P\u0101hala, Hawaii",
+      "time": 1797932725460,
+      "depth": 33.1500015258789,
+      "lat": 19.1638,
+      "lon": -155.5133,
+      "region": "P\u0101hala (deep)",
+      "type": "earthquake",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/hv75087992"
+    },
     {
       "mag": 1.84,
       "place": "10 km SSE of Volcano, Hawaii",
@@ -3737,116 +3770,6 @@
       "region": "P\u0101hala (deep)",
       "type": "earthquake",
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/hv75074962"
-    },
-    {
-      "mag": 1.85,
-      "place": "17 km SE of Naalehu, Hawaii",
-      "time": 1795362163940,
-      "depth": 32.4300003051758,
-      "lat": 18.9762,
-      "lon": -155.4425,
-      "region": "Elsewhere on the island",
-      "type": "earthquake",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/hv75074712"
-    },
-    {
-      "mag": 1.78,
-      "place": "21 km SE of Naalehu, Hawaii",
-      "time": 1795361829330,
-      "depth": 29.9400005340576,
-      "lat": 18.9467,
-      "lon": -155.4172,
-      "region": "Elsewhere on the island",
-      "type": "earthquake",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/hv75074702"
-    },
-    {
-      "mag": 1.8,
-      "place": "14 km SE of Naalehu, Hawaii",
-      "time": 1795360763530,
-      "depth": 33.5299987792969,
-      "lat": 18.9908,
-      "lon": -155.4627,
-      "region": "Elsewhere on the island",
-      "type": "earthquake",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/hv75074692"
-    },
-    {
-      "mag": 1.83,
-      "place": "20 km SE of Naalehu, Hawaii",
-      "time": 1795360321250,
-      "depth": 31.6100006103516,
-      "lat": 18.954,
-      "lon": -155.4225,
-      "region": "Elsewhere on the island",
-      "type": "earthquake",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/hv75074687"
-    },
-    {
-      "mag": 1.97,
-      "place": "15 km ESE of Naalehu, Hawaii",
-      "time": 1795359797760,
-      "depth": 36.42,
-      "lat": 18.9907,
-      "lon": -155.4577,
-      "region": "Elsewhere on the island",
-      "type": "earthquake",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/hv75074677"
-    },
-    {
-      "mag": 1.72,
-      "place": "0 km W of Honaunau-Napoopoo, Hawaii",
-      "time": 1795359595640,
-      "depth": 9,
-      "lat": 19.4552,
-      "lon": -155.8707,
-      "region": "Elsewhere on the island",
-      "type": "earthquake",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/hv75074672"
-    },
-    {
-      "mag": 1.73,
-      "place": "25 km SW of Laup\u0101hoehoe, Hawaii",
-      "time": 1795356755290,
-      "depth": 25.5,
-      "lat": 19.8058,
-      "lon": -155.3865,
-      "region": "Elsewhere on the island",
-      "type": "earthquake",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/hv75074662"
-    },
-    {
-      "mag": 2.21,
-      "place": "13 km ESE of Naalehu, Hawaii",
-      "time": 1795356348580,
-      "depth": 39.04,
-      "lat": 19.0145,
-      "lon": -155.4635,
-      "region": "Elsewhere on the island",
-      "type": "earthquake",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/hv75074657"
-    },
-    {
-      "mag": 2,
-      "place": "23 km E of Honaunau-Napoopoo, Hawaii",
-      "time": 1795349261300,
-      "depth": 0.36,
-      "lat": 19.4673,
-      "lon": -155.645,
-      "region": "Mauna Loa",
-      "type": "earthquake",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/hv75074647"
-    },
-    {
-      "mag": 1.74,
-      "place": "2 km SW of P\u0101hala, Hawaii",
-      "time": 1795339690190,
-      "depth": 29.09,
-      "lat": 19.1878,
-      "lon": -155.4893,
-      "region": "P\u0101hala (deep)",
-      "type": "earthquake",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/hv75074617"
     }
   ]
 }
