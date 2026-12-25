@@ -1,130 +1,130 @@
 {
-  "generated": "2026-12-25T03:06:14.172083+00:00",
-  "generated_hst": "2026-12-24 17:06 HST",
+  "generated": "2026-12-25T10:31:18.304934+00:00",
+  "generated_hst": "2026-12-25 00:31 HST",
   "images": {
     "https://volcanoes.usgs.gov/cams/HLcam/images/HLcam.gif": {
       "ok": true,
-      "modified": "2026-12-25T02:06:19+00:00"
+      "modified": "2026-12-25T10:06:19+00:00"
     },
     "https://volcanoes.usgs.gov/cams/HLcam/images/M.jpg": {
       "ok": true,
-      "modified": "2026-12-25T02:40:02+00:00"
+      "modified": "2026-12-25T10:20:02+00:00"
     },
     "https://volcanoes.usgs.gov/cams/MK2cam/images/M.jpg": {
       "ok": true,
-      "modified": "2026-12-25T02:56:03+00:00"
+      "modified": "2026-12-25T10:26:02+00:00"
     },
     "https://volcanoes.usgs.gov/cams/MK2cam/images/MK2cam.gif": {
       "ok": true,
-      "modified": "2026-12-25T02:26:20+00:00"
+      "modified": "2026-12-25T10:26:20+00:00"
     },
     "https://volcanoes.usgs.gov/observatories/hvo/cams/B1cam/images/B1cam.gif": {
       "ok": true,
-      "modified": "2026-12-25T03:00:09+00:00"
+      "modified": "2026-12-25T10:30:12+00:00"
     },
     "https://volcanoes.usgs.gov/observatories/hvo/cams/B1cam/images/M.jpg": {
       "ok": true,
-      "modified": "2026-12-25T03:00:10+00:00"
+      "modified": "2026-12-25T10:30:13+00:00"
     },
     "https://volcanoes.usgs.gov/observatories/hvo/cams/F1cam/images/F1cam.gif": {
       "ok": true,
-      "modified": "2026-12-25T02:03:07+00:00"
+      "modified": "2026-12-25T10:03:08+00:00"
     },
     "https://volcanoes.usgs.gov/observatories/hvo/cams/F1cam/images/M.jpg": {
       "ok": true,
-      "modified": "2026-12-25T02:59:03+00:00"
+      "modified": "2026-12-25T10:29:02+00:00"
     },
     "https://volcanoes.usgs.gov/observatories/hvo/cams/K2cam/images/K2cam.gif": {
       "ok": true,
-      "modified": "2026-12-25T03:00:09+00:00"
+      "modified": "2026-12-25T10:30:12+00:00"
     },
     "https://volcanoes.usgs.gov/observatories/hvo/cams/K2cam/images/M.jpg": {
-      "ok": false,
-      "status": 522
+      "ok": true,
+      "modified": "2026-12-25T10:30:14+00:00"
     },
     "https://volcanoes.usgs.gov/observatories/hvo/cams/KPcam/images/KPcam.gif": {
       "ok": true,
-      "modified": "2026-12-25T03:00:09+00:00"
+      "modified": "2026-12-25T10:30:12+00:00"
     },
     "https://volcanoes.usgs.gov/observatories/hvo/cams/KPcam/images/M.jpg": {
-      "ok": true,
-      "modified": "2026-12-25T03:00:11+00:00"
+      "ok": false,
+      "status": 522
     },
     "https://volcanoes.usgs.gov/observatories/hvo/cams/KWcam/images/KWcam.gif": {
       "ok": true,
-      "modified": "2026-12-25T03:00:09+00:00"
+      "modified": "2026-12-25T10:30:12+00:00"
     },
     "https://volcanoes.usgs.gov/observatories/hvo/cams/KWcam/images/M.jpg": {
       "ok": true,
-      "modified": "2026-12-25T03:00:10+00:00"
+      "modified": "2026-12-25T10:30:13+00:00"
     },
     "https://volcanoes.usgs.gov/observatories/hvo/cams/M2cam/images/M.jpg": {
       "ok": true,
-      "modified": "2026-12-25T02:45:13+00:00"
+      "modified": "2026-12-25T10:25:10+00:00"
     },
     "https://volcanoes.usgs.gov/observatories/hvo/cams/M2cam/images/M2cam.gif": {
       "ok": true,
-      "modified": "2026-12-25T02:16:18+00:00"
+      "modified": "2026-12-25T10:16:16+00:00"
     },
     "https://volcanoes.usgs.gov/observatories/hvo/cams/M3cam/images/M.jpg": {
       "ok": true,
-      "modified": "2026-12-25T03:00:11+00:00"
+      "modified": "2026-12-25T10:30:14+00:00"
     },
     "https://volcanoes.usgs.gov/observatories/hvo/cams/M3cam/images/M3cam.gif": {
       "ok": true,
-      "modified": "2026-12-25T03:00:09+00:00"
+      "modified": "2026-12-25T10:30:12+00:00"
     },
     "https://volcanoes.usgs.gov/observatories/hvo/cams/MKcam/images/M.jpg": {
-      "ok": false,
-      "status": 522
+      "ok": true,
+      "modified": "2026-12-25T10:30:15+00:00"
     },
     "https://volcanoes.usgs.gov/observatories/hvo/cams/MKcam/images/MKcam.gif": {
       "ok": true,
-      "modified": "2026-12-25T03:00:09+00:00"
+      "modified": "2026-12-25T10:30:12+00:00"
     },
     "https://volcanoes.usgs.gov/observatories/hvo/cams/MLcam/images/M.jpg": {
       "ok": true,
-      "modified": "2026-12-25T03:00:12+00:00"
+      "modified": "2026-12-25T10:30:15+00:00"
     },
     "https://volcanoes.usgs.gov/observatories/hvo/cams/MLcam/images/MLcam.gif": {
       "ok": true,
-      "modified": "2026-12-25T03:00:09+00:00"
+      "modified": "2026-12-25T10:20:05+00:00"
     },
     "https://volcanoes.usgs.gov/observatories/hvo/cams/S2cam/images/M.jpg": {
       "ok": true,
-      "modified": "2026-12-25T03:00:30+00:00"
+      "modified": "2026-12-25T10:20:27+00:00"
     },
     "https://volcanoes.usgs.gov/observatories/hvo/cams/S2cam/images/S2cam.gif": {
       "ok": true,
-      "modified": "2026-12-25T03:00:39+00:00"
+      "modified": "2026-12-25T10:20:36+00:00"
     },
     "https://volcanoes.usgs.gov/observatories/hvo/cams/V1cam/images/M.jpg": {
       "ok": true,
-      "modified": "2026-12-25T02:59:02+00:00"
+      "modified": "2026-12-25T10:29:02+00:00"
     },
     "https://volcanoes.usgs.gov/observatories/hvo/cams/V1cam/images/V1cam.gif": {
       "ok": true,
-      "modified": "2026-12-25T02:54:13+00:00"
+      "modified": "2026-12-25T09:54:13+00:00"
     },
     "https://volcanoes.usgs.gov/observatories/hvo/cams/V2cam/images/M.jpg": {
       "ok": true,
-      "modified": "2026-12-25T03:00:13+00:00"
+      "modified": "2026-12-25T10:20:09+00:00"
     },
     "https://volcanoes.usgs.gov/observatories/hvo/cams/V2cam/images/V2cam.gif": {
       "ok": true,
-      "modified": "2026-12-25T03:00:09+00:00"
+      "modified": "2026-12-25T10:20:06+00:00"
     },
     "https://volcanoes.usgs.gov/observatories/hvo/cams/V3cam/images/M.jpg": {
       "ok": true,
-      "modified": "2026-12-25T02:59:02+00:00"
+      "modified": "2026-12-25T10:29:02+00:00"
     },
     "https://volcanoes.usgs.gov/observatories/hvo/cams/V3cam/images/V3cam.gif": {
       "ok": true,
-      "modified": "2026-12-25T02:58:12+00:00"
+      "modified": "2026-12-25T09:58:12+00:00"
     },
     "https://volcanoes.usgs.gov/vsc/captures/kilauea/NPOC-JCUZ-GPS-1month.png": {
-      "ok": false,
-      "status": 522
+      "ok": true,
+      "modified": "2026-12-24T21:38:22+00:00"
     },
     "https://volcanoes.usgs.gov/vsc/captures/kilauea/NPOC-MP3R-GPS-1yr.png": {
       "ok": true,
@@ -132,87 +132,87 @@
     },
     "https://volcanoes.usgs.gov/vsc/captures/kilauea/POC-TILT-1mo.png": {
       "ok": true,
-      "modified": "2026-12-25T02:41:02+00:00"
+      "modified": "2026-12-25T09:41:11+00:00"
     },
     "https://volcanoes.usgs.gov/vsc/captures/kilauea/POC-TILT-1week.png": {
       "ok": true,
-      "modified": "2026-12-25T02:59:52+00:00"
+      "modified": "2026-12-25T10:28:44+00:00"
     },
     "https://volcanoes.usgs.gov/vsc/captures/kilauea/POC-TILT-1year.png": {
       "ok": true,
-      "modified": "2026-12-25T02:56:53+00:00"
+      "modified": "2026-12-25T10:25:29+00:00"
     },
     "https://volcanoes.usgs.gov/vsc/captures/kilauea/SUMDFW-1mo-SO2.png": {
       "ok": true,
-      "modified": "2026-12-25T02:57:51+00:00"
+      "modified": "2026-12-25T10:26:37+00:00"
     },
     "https://volcanoes.usgs.gov/vsc/captures/kilauea/SUMDFW-1y-SO2.png": {
       "ok": true,
-      "modified": "2026-12-25T02:59:32+00:00"
+      "modified": "2026-12-25T10:27:08+00:00"
     },
     "https://volcanoes.usgs.gov/vsc/captures/kilauea/UWD-TILT-1year.png": {
       "ok": true,
-      "modified": "2026-12-25T02:57:02+00:00"
+      "modified": "2026-12-25T10:25:23+00:00"
     },
     "https://volcanoes.usgs.gov/vsc/captures/kilauea/UWD-TILT-Dec2024_to_now.png": {
       "ok": true,
-      "modified": "2026-12-25T03:04:12+00:00"
+      "modified": "2026-12-25T10:29:49+00:00"
     },
     "https://volcanoes.usgs.gov/vsc/captures/kilauea/UWD-TILT-month.png": {
-      "ok": false,
-      "status": 522
+      "ok": true,
+      "modified": "2026-12-25T10:26:08+00:00"
     },
     "https://volcanoes.usgs.gov/vsc/captures/kilauea/UWD-TILT-week.png": {
       "ok": true,
-      "modified": "2026-12-25T02:59:41+00:00"
+      "modified": "2026-12-25T10:30:05+00:00"
     },
     "https://volcanoes.usgs.gov/vsc/captures/kilauea/UWEV-CRIM-GPS-1month.png": {
       "ok": true,
       "modified": "2026-12-24T21:38:23+00:00"
     },
     "https://volcanoes.usgs.gov/vsc/captures/kilauea/UWEV-CRIM-GPS-1yr.png": {
-      "ok": false,
-      "status": 522
+      "ok": true,
+      "modified": "2026-12-24T21:38:46+00:00"
     },
     "https://volcanoes.usgs.gov/vsc/captures/kilauea/earthquake_map_month.png": {
       "ok": true,
-      "modified": "2026-12-24T23:39:02+00:00"
+      "modified": "2026-12-25T09:39:15+00:00"
     },
     "https://volcanoes.usgs.gov/vsc/captures/kilauea/earthquake_map_past_week.png": {
       "ok": true,
-      "modified": "2026-12-25T03:04:07+00:00"
+      "modified": "2026-12-25T10:05:09+00:00"
     },
     "https://volcanoes.usgs.gov/vsc/captures/kilauea/earthquake_map_year.png": {
-      "ok": false,
-      "status": 522
+      "ok": true,
+      "modified": "2026-12-25T09:46:22+00:00"
     },
     "https://volcanoes.usgs.gov/vsc/captures/kilauea/earthquake_time_depth_month.png": {
       "ok": true,
-      "modified": "2026-12-24T23:39:02+00:00"
+      "modified": "2026-12-25T09:39:15+00:00"
     },
     "https://volcanoes.usgs.gov/vsc/captures/kilauea/earthquake_time_depth_week.png": {
       "ok": true,
-      "modified": "2026-12-25T02:54:14+00:00"
+      "modified": "2026-12-25T10:24:51+00:00"
     },
     "https://volcanoes.usgs.gov/vsc/captures/kilauea/earthquake_time_depth_year.png": {
       "ok": true,
-      "modified": "2026-12-25T00:01:05+00:00"
+      "modified": "2026-12-25T10:01:16+00:00"
     },
     "https://volcanoes.usgs.gov/vsc/captures/kilauea/hmm-elevation-month.png": {
       "ok": true,
       "modified": "2026-12-24T21:38:17+00:00"
     },
     "https://volcanoes.usgs.gov/vsc/captures/kilauea/hmm-elevation-week.png": {
-      "ok": true,
-      "modified": "2026-12-25T02:56:21+00:00"
+      "ok": false,
+      "status": 522
     },
     "https://volcanoes.usgs.gov/vsc/captures/kilauea/hmm-lavalake-depth-yr.png": {
       "ok": true,
-      "modified": "2026-12-25T01:12:03+00:00"
+      "modified": "2026-12-25T09:12:11+00:00"
     },
     "https://volcanoes.usgs.gov/vsc/captures/mauna_loa/MLSP-GPS-1yr_up.png": {
-      "ok": false,
-      "status": 522
+      "ok": true,
+      "modified": "2026-12-24T21:38:32+00:00"
     },
     "https://volcanoes.usgs.gov/vsc/captures/mauna_loa/MLSP-GPS-5yr_up.png": {
       "ok": true,
@@ -220,11 +220,11 @@
     },
     "https://volcanoes.usgs.gov/vsc/captures/mauna_loa/MOK-TILT-1mo.png": {
       "ok": true,
-      "modified": "2026-12-25T02:40:46+00:00"
+      "modified": "2026-12-25T09:40:52+00:00"
     },
     "https://volcanoes.usgs.gov/vsc/captures/mauna_loa/MOK-TILT-1wk.png": {
       "ok": true,
-      "modified": "2026-12-25T02:59:58+00:00"
+      "modified": "2026-12-25T10:28:39+00:00"
     }
   }
 }
