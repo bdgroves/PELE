@@ -2,8 +2,9 @@ name: PELE Data Fetch
 
 on:
   schedule:
-    # Hourly at :15 (volcanic activity can change rapidly)
-    - cron: '15 * * * *'
+    # Twice an hour. GitHub often skips or delays scheduled runs (every 4 to 6
+    # hours in practice), so index.html also asks HANS for the alert level itself.
+    - cron: '12,42 * * * *'
   push:
     branches: [main]
   workflow_dispatch:

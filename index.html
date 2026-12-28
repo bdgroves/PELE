@@ -1214,14 +1214,47 @@ function renderDepthTime() {
 const NAMES = { kilauea: 'Kīlauea', hualalai: 'Hualālai', haleakala: 'Haleakalā', 'mauna loa': 'Mauna Loa', 'mauna kea': 'Mauna Kea' };
 function displayName(n) { return NAMES[(n || '').toLowerCase()] || n; }
 
+const HANS_MONITORED = 'https://volcanoes.usgs.gov/hans-public/api/volcano/getMonitoredVolcanoes';
+let KIL_LIVE = null, NOTICES_AT = null;   // newest HANS notice for Kīlauea; when our saved notices were fetched
+
 async function loadAlerts() {
-  let data;
+  let data = null;
   try {
     data = await tryFetch('data/volcanoes.json');
+    renderAlerts(data);
   } catch {
-    document.getElementById('dataAge').textContent = 'Live (no cached data)';
-    return;
+    document.getElementById('dataAge').textContent = 'Saved data unavailable';
   }
+  // The saved copy can be a few hours old and an alert can change in minutes,
+  // so ask HANS for the current levels too. If that fails, the saved copy stays.
+  try {
+    const ctl = new AbortController(), t = setTimeout(() => ctl.abort(), 12000);
+    const res = await fetch(HANS_MONITORED, { signal: ctl.signal, cache: 'no-store' });
+    if (!res.ok) throw new Error(res.status);
+    const all = await res.json();
+    clearTimeout(t);
+    const live = Object.fromEntries(all.filter(v => v.obs_abbr === 'hvo' && v.alert_level).map(v => [v.volcano_name.toLowerCase(), v]));
+    const base = data && data.volcanoes ? data.volcanoes : [];
+    if (!base.length || !live.kilauea) return;
+    renderAlerts({ ...data,
+      volcanoes: base.map(v => { const l = live[v.name.toLowerCase()]; return l ? { ...v, alert_level: l.alert_level, color_code: l.color_code } : v; }),
+      generated_hst: 'live, ' + hstTime(Date.now()) + ' HST' });
+    KIL_LIVE = live.kilauea;
+    showNewerNotice();
+  } catch (e) { console.warn('Live alert check failed, using the saved copy:', e); }
+}
+
+// HVO has put something out since our saved notices were fetched: say so and link to it.
+function showNewerNotice() {
+  document.querySelectorAll('.newer-notice').forEach(el => el.remove());
+  if (!KIL_LIVE || !NOTICES_AT || KIL_LIVE.sent_unixtime * 1000 <= NOTICES_AT) return;
+  if (!/^https:\/\/volcanoes\.usgs\.gov\//.test(KIL_LIVE.notice_url || '')) return;
+  const html = `<div class="notice-card newer-notice"><div class="notice-date">${hstTime(KIL_LIVE.sent_unixtime * 1000)} HST · ${esc(KIL_LIVE.alert_level)}/${esc(KIL_LIVE.color_code)}</div>` +
+    `<div class="notice-text">HVO has a newer notice than the ones below. <a href="${esc(KIL_LIVE.notice_url)}" target="_blank" rel="noopener">Read it at USGS ↗</a></div></div>`;
+  ['latestNotice', 'observatoryMessages'].forEach(id => document.getElementById(id).insertAdjacentHTML('afterbegin', html));
+}
+
+function renderAlerts(data) {
   const vs = data.volcanoes || [];
   VOLCANOES = vs;
   drawVolcanoes();
@@ -1287,6 +1320,7 @@ async function loadNotices() {
   const latestContainer = document.getElementById('latestNotice');
   const feedContainer = document.getElementById('observatoryMessages');
   const notices = (data && data.kilauea_notices) || [];
+  NOTICES_AT = data && data.generated ? Date.parse(data.generated) : null;
 
   if (notices.length) {
     // --- Overview card: show #1 only ---
@@ -1482,7 +1516,7 @@ loadEpisodes().catch(e => {
   document.getElementById('episodeDetail').innerHTML = 'See <a href="https://www.usgs.gov/volcanoes/kilauea/science/eruption-information" target="_blank" rel="noopener">USGS eruption table</a>';
   document.getElementById('episodeTimeline').innerHTML = '<div class="notice-card"><div class="notice-text">Episode table unavailable. <a href="https://www.usgs.gov/volcanoes/kilauea/science/eruption-information" target="_blank" rel="noopener">View it on USGS.gov ↗</a></div></div>';
 });
-loadNotices().catch(console.error);
+loadNotices().then(showNewerNotice).catch(console.error);
 findUSGSLiveStreams(); // Discover and embed YouTube livestreams
 Object.keys(PLOTS).forEach(renderPlots);
 loadImageStatus();
@@ -1498,7 +1532,7 @@ setInterval(refreshImages, 120000);
 setInterval(() => {
   loadEarthquakes().catch(console.error);
   loadAlerts().catch(console.error);
-  loadNotices().catch(console.error);
+  loadNotices().then(showNewerNotice).catch(console.error);
   loadEpisodes().catch(console.error);
   loadImageStatus();
 }, 600000);
