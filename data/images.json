@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-28T13:44:05.438180+00:00",
-  "generated_hst": "2026-12-28 03:44 HST",
+  "generated": "2026-12-28T13:47:19.150198+00:00",
+  "generated_hst": "2026-12-28 03:47 HST",
   "images": {
     "https://volcanoes.usgs.gov/cams/HLcam/images/HLcam.gif": {
       "ok": true,
@@ -15,8 +15,8 @@
       "modified": "2026-12-28T13:36:02+00:00"
     },
     "https://volcanoes.usgs.gov/cams/MK2cam/images/MK2cam.gif": {
-      "ok": true,
-      "modified": "2026-12-28T13:26:20+00:00"
+      "ok": false,
+      "status": 522
     },
     "https://volcanoes.usgs.gov/observatories/hvo/cams/B1cam/images/B1cam.gif": {
       "ok": true,
@@ -75,8 +75,8 @@
       "modified": "2026-12-28T13:40:07+00:00"
     },
     "https://volcanoes.usgs.gov/observatories/hvo/cams/MKcam/images/M.jpg": {
-      "ok": true,
-      "modified": "2026-12-28T13:40:09+00:00"
+      "ok": false,
+      "status": 522
     },
     "https://volcanoes.usgs.gov/observatories/hvo/cams/MKcam/images/MKcam.gif": {
       "ok": true,
@@ -131,20 +131,20 @@
       "modified": "2026-12-27T21:38:51+00:00"
     },
     "https://volcanoes.usgs.gov/vsc/captures/kilauea/POC-TILT-1mo.png": {
-      "ok": false,
-      "status": 522
+      "ok": true,
+      "modified": "2026-12-28T13:42:30+00:00"
     },
     "https://volcanoes.usgs.gov/vsc/captures/kilauea/POC-TILT-1week.png": {
-      "ok": true,
-      "modified": "2026-12-28T13:33:44+00:00"
+      "ok": false,
+      "status": 522
     },
     "https://volcanoes.usgs.gov/vsc/captures/kilauea/POC-TILT-1year.png": {
       "ok": true,
       "modified": "2026-12-28T13:36:37+00:00"
     },
     "https://volcanoes.usgs.gov/vsc/captures/kilauea/SUMDFW-1mo-SO2.png": {
-      "ok": true,
-      "modified": "2026-12-28T13:38:55+00:00"
+      "ok": false,
+      "status": 522
     },
     "https://volcanoes.usgs.gov/vsc/captures/kilauea/SUMDFW-1y-SO2.png": {
       "ok": true,
@@ -152,27 +152,27 @@
     },
     "https://volcanoes.usgs.gov/vsc/captures/kilauea/UWD-TILT-1year.png": {
       "ok": true,
-      "modified": "2026-12-28T13:34:54+00:00"
+      "modified": "2026-12-28T13:44:58+00:00"
     },
     "https://volcanoes.usgs.gov/vsc/captures/kilauea/UWD-TILT-Dec2024_to_now.png": {
       "ok": true,
-      "modified": "2026-12-28T13:25:54+00:00"
+      "modified": "2026-12-28T13:45:54+00:00"
     },
     "https://volcanoes.usgs.gov/vsc/captures/kilauea/UWD-TILT-month.png": {
       "ok": true,
-      "modified": "2026-12-28T13:34:33+00:00"
+      "modified": "2026-12-28T13:45:05+00:00"
     },
     "https://volcanoes.usgs.gov/vsc/captures/kilauea/UWD-TILT-week.png": {
       "ok": true,
-      "modified": "2026-12-28T13:34:29+00:00"
+      "modified": "2026-12-28T13:45:57+00:00"
     },
     "https://volcanoes.usgs.gov/vsc/captures/kilauea/UWEV-CRIM-GPS-1month.png": {
       "ok": true,
       "modified": "2026-12-27T21:38:40+00:00"
     },
     "https://volcanoes.usgs.gov/vsc/captures/kilauea/UWEV-CRIM-GPS-1yr.png": {
-      "ok": false,
-      "status": 522
+      "ok": true,
+      "modified": "2026-12-27T21:39:21+00:00"
     },
     "https://volcanoes.usgs.gov/vsc/captures/kilauea/earthquake_map_month.png": {
       "ok": true,
@@ -204,11 +204,11 @@
     },
     "https://volcanoes.usgs.gov/vsc/captures/kilauea/hmm-elevation-week.png": {
       "ok": true,
-      "modified": "2026-12-28T13:33:18+00:00"
+      "modified": "2026-12-28T13:44:30+00:00"
     },
     "https://volcanoes.usgs.gov/vsc/captures/kilauea/hmm-lavalake-depth-yr.png": {
-      "ok": true,
-      "modified": "2026-12-28T13:13:27+00:00"
+      "ok": false,
+      "status": 522
     },
     "https://volcanoes.usgs.gov/vsc/captures/mauna_loa/MLSP-GPS-1yr_up.png": {
       "ok": true,
@@ -219,8 +219,8 @@
       "modified": "2026-12-27T21:38:39+00:00"
     },
     "https://volcanoes.usgs.gov/vsc/captures/mauna_loa/MOK-TILT-1mo.png": {
-      "ok": false,
-      "status": 522
+      "ok": true,
+      "modified": "2026-12-28T13:42:16+00:00"
     },
     "https://volcanoes.usgs.gov/vsc/captures/mauna_loa/MOK-TILT-1wk.png": {
       "ok": true,
