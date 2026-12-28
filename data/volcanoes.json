@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-28T13:46:51.582889+00:00",
-  "generated_hst": "2026-12-28 03:46 HST",
+  "generated": "2026-12-28T23:46:12.762385+00:00",
+  "generated_hst": "2026-12-28 13:46 HST",
   "volcanoes": [
     {
       "name": "Haleakala",
@@ -22,8 +22,8 @@
     },
     {
       "name": "Kilauea",
-      "alert_level": "WATCH",
-      "color_code": "ORANGE",
+      "alert_level": "ADVISORY",
+      "color_code": "YELLOW",
       "observatory": "hvo",
       "latitude": 19.421,
       "longitude": -155.287,
