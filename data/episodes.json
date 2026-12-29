@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-29T15:44:05.628986+00:00",
+  "generated": "2026-12-29T22:11:29.939768+00:00",
   "source": "https://www.usgs.gov/volcanoes/kilauea/science/eruption-information",
   "columns": [
     "Episode Number",
@@ -761,10 +761,23 @@
       "end_iso": "2026-12-14T04:23:00-10:00",
       "duration": "6 hours",
       "duration_h": 6.0,
-      "pause_after": "TBD",
+      "pause_after": "14 days",
       "height_m": 150.0,
       "volume_mm3": 5.0,
       "notes": "Overflows from the north and southwest vents prior to lava fountaining from the north vent"
+    },
+    {
+      "episode": 59,
+      "start": "December 28, 2026 - 6:15 a.m.",
+      "end": "December 28, 2026 - 8:15 a.m.",
+      "start_iso": "2026-12-28T06:15:00-10:00",
+      "end_iso": "2026-12-28T08:15:00-10:00",
+      "duration": "2 hours",
+      "duration_h": 2.0,
+      "pause_after": "TBD",
+      "height_m": 250.0,
+      "volume_mm3": 6.2,
+      "notes": "Overflows from the southwest vent prior to lava fountaining from the southwest vent"
     }
   ],
   "events": [
@@ -796,11 +809,11 @@
     }
   ],
   "summary": {
-    "count": 58,
-    "last_episode": 58,
-    "last_start_iso": "2026-12-13T22:25:00-10:00",
-    "last_end_iso": "2026-12-14T04:23:00-10:00",
-    "last_height_m": 150.0,
+    "count": 59,
+    "last_episode": 59,
+    "last_start_iso": "2026-12-28T06:15:00-10:00",
+    "last_end_iso": "2026-12-28T08:15:00-10:00",
+    "last_height_m": 250.0,
     "pauses_days": [
       0.7,
       0.9,
@@ -858,7 +871,8 @@
       52.3,
       19.1,
       17.3,
-      20.7
+      20.7,
+      14.1
     ],
     "median_pause_last10_days": 17.3,
     "longest_pause_days": 52.3
