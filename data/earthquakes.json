@@ -1,14 +1,14 @@
 {
-  "generated": "2027-01-01T22:12:03.260276+00:00",
-  "generated_hst": "2027-01-01 12:12 HST",
+  "generated": "2027-01-02T02:41:21.048295+00:00",
+  "generated_hst": "2027-01-01 16:41 HST",
   "summary": {
-    "total": 77,
+    "total": 75,
     "largest_mag": 2.84,
-    "avg_depth_km": 22.9,
-    "m2_plus": 20,
+    "avg_depth_km": 23.4,
+    "m2_plus": 19,
     "m3_plus": 0,
-    "period_start": "2026-12-25T22:12:03.260276+00:00",
-    "period_end": "2027-01-01T22:12:03.260276+00:00"
+    "period_start": "2026-12-26T02:41:21.048295+00:00",
+    "period_end": "2027-01-02T02:41:21.048295+00:00"
   },
   "summary_30d": {
     "total": 337,
@@ -18,10 +18,10 @@
     "m3_plus": 2
   },
   "regions_7d": {
-    "Elsewhere on the island": 9,
-    "K\u012blauea rift zones": 20,
-    "K\u012blauea summit": 6,
     "P\u0101hala (deep)": 39,
+    "Elsewhere on the island": 9,
+    "K\u012blauea rift zones": 18,
+    "K\u012blauea summit": 6,
     "Mauna Loa": 3
   },
   "daily": [
@@ -201,12 +201,23 @@
     },
     {
       "date": "2027-01-01",
-      "total": 6,
+      "total": 7,
       "m2_plus": 4,
       "summit": 1
     }
   ],
   "earthquakes": [
+    {
+      "mag": 1.79,
+      "place": "15 km NE of P\u0101hala, Hawaii",
+      "time": 1798855512380,
+      "depth": 30.5900001525879,
+      "lat": 19.297,
+      "lon": -155.372,
+      "region": "P\u0101hala (deep)",
+      "type": "earthquake",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/hv75092822"
+    },
     {
       "mag": 2,
       "place": "26 km SE of Naalehu, Hawaii",
@@ -3902,17 +3913,6 @@
       "region": "P\u0101hala (deep)",
       "type": "earthquake",
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/hv75079597"
-    },
-    {
-      "mag": 1.64,
-      "place": "2 km W of P\u0101hala, Hawaii",
-      "time": 1796256076360,
-      "depth": 36.53,
-      "lat": 19.202,
-      "lon": -155.5013,
-      "region": "P\u0101hala (deep)",
-      "type": "earthquake",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/hv75079487"
     }
   ]
 }
